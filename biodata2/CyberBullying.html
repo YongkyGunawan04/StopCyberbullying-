@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edukasi Cyber Bullying</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#ededed,#fcfcfc);
+transition:0.4s;
+color:#222;
+}
+
+.dark{
+background:#111827;
+color:white;
+}
+
+header{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+background:linear-gradient(135deg,#2563eb,#06b6d4);
+color:white;
+}
+
+header h1{
+font-size:80px;
+margin-bottom:10px;
+animation: muncul 3s;
+}
+
+header p{
+margin:20px;
+font-size:20px;
+animation: muncul 3s;
+}
+
+.number{
+font-size:40px;
+font-weight:bold;
+color:#2563eb;
+}
+
+.number1{
+font-size:35px;
+font-weight:bold;
+color:#2563eb;
+}
+
+.dark.number{
+    color:#38bdf8;
+}
+
+.container{
+width: 100%;
+max-width:1100px;
+margin:auto;
+padding: 30px;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:20px 0;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.dark .card{
+background:#1f2937;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+h2{
+color:#000304;
+margin-bottom:15px;
+}
+
+.dark h2{
+    color: white;
+    margin-bottom: 15px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-size:16px;
+margin:8px;
+transition:.3s;
+animation: muncul 3s;
+}
+
+button:hover{
+transform: scale(1.08);
+}
+
+.case{
+padding:15px;
+background:#cddaff;
+border-left:6px solid rgb(27, 35, 252);
+margin:10px 0;
+border-radius:10px;
+}
+
+.dark .case{
+background:#162f5f;
+}
+
+.quiz{
+margin-top:15px;
+}
+
+.option{
+display:block;
+margin:10px 0;
+padding:10px;
+background:#2563eb;
+color: white;
+border-radius:10px;
+cursor:pointer;
+}
+
+.option1{
+display:block;
+margin:10px 0;
+padding:10px;
+background:rgb(255, 255, 255);
+border-radius:10px;
+cursor:pointer;
+}
+
+.option:hover{
+background:#1d4ed8;
+}
+
+
+.primary{
+    background: white;
+    color: #2563eb;
+}
+
+.secondary{
+    background-color: #111;
+    color:white;
+}
+
+footer{
+text-align:center;
+padding:20px;
+margin-top:20px;
+}
+
+@keyframes muncul{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+section{
+padding:60px 10%;
+}
+}
+
+section{
+    padding: 20px 10%;
+}
+
+.tip{
+padding:12px;
+background:#E8F5E9;
+margin:10px 0;
+border-radius:10px;
+}
+
+.dark .tip{
+background:#2c3e2f;
+}
+
+
+</style>
+
+</head>
+<body>
+
+<header>
+<h1> Edukasi Cyber Bullying</h1>
+<p>Bijak Bermedia Sosial, Stop Perundungan Digital</p>
+
+<button class="primary"
+onclick="document.getElementById('info').scrollIntoView()">
+Mulai
+</button>
+
+<button class="secondary"
+onclick="darkMode()">
+🌙 Dark Mode
+</button>
+</header>
+
+<div class="container">
+
+<section id="info">
+
+</div>
+
+</section> 
+<section>
+    <div class="card">
+<h2>Apa Itu Cyber Bullying?</h2>
+
+<p>
+Cyber bullying adalah tindakan menghina, mengancam, mempermalukan,
+atau mengintimidasi seseorang melalui media digital seperti media sosial,
+chat, game online, maupun platform internet lainnya.
+</p>
+
+</div>
+</section>
+
+<section>
+    <div class="card">
+<h2>Jenis-Jenis Cyberbullying</h2>
+
+<div class="case">
+    <b> 1. Harassment (pelecehan)</b><br><br>
+
+Mengirim pesan kasar, menghina, atau mengancam secara terus-menerus.
+
+ </div>
+
+<div class="case">
+    <b> 2. Flaming</b><br><br>
+
+    Berdebat dengan kata-kata kasar di media sosial atau game online.
+</div>
+
+<div class="case">
+    <b> 3. Outing</b><br><br>
+
+    Menyebarkan foto, video, atau rahasia seseorang tanpa izin.
+</div>
+
+<div class="case">
+    <b> 4. Exclusion</b><br><br>
+
+Mengucilkan seseorang dari grup online dengan sengaja.
+</div>
+
+<div class="case">
+    <b> 5. Hate Speech</b><br><br>
+
+   Menyamar menjadi orang lain untuk merusak nama baiknya.
+</div>
+
+<div class="case">
+    <b> 6. Impersonation</b><br><br>
+
+    Menyamar menjadi orang lain untuk merusak nama baiknya.
+</div>
+
+</div>
+</section>
+   
+<section>
+    <div class="card">
+<h2>Contoh Kasus Cyber Bullying</h2>
+
+<div class="case">
+<b>Kasus 1</b><br><br>
+
+Seorang siswa mengunggah foto temannya ke media sosial
+lalu memberikan caption yang menghina penampilannya.
+Banyak pengguna lain ikut memberikan komentar negatif
+hingga korban merasa malu dan tidak percaya diri.
+</div>
+
+<div class="case">
+<b>Kasus 2</b><br><br>
+
+Seseorang membuat akun palsu menggunakan nama temannya,
+kemudian menyebarkan informasi bohong sehingga reputasi korban rusak.
+</div>
+
+<div class="case">
+<b>Kasus 3</b><br><br>
+
+Di grup kelas, beberapa siswa terus-menerus mengirim pesan ejekan
+kepada satu siswa sehingga korban memilih keluar dari grup
+dan merasa takut berinteraksi dengan teman-temannya.
+</div>
+
+</div>
+</section>
+
+<section>
+
+<h1>Dampak Cyberbullying</h1>
+<h2>Bagi Korban</h2>
+
+<div class="grid">
+
+<div class="card">
+    
+<div class="number">33%</div>
+Kesulitan Bersosialisasi.
+<div class="option1"
+onmouseenter="lihat1()">
+</div>
+</div>
+
+<div class="card">
+<div class="number">20%</div>
+Menurunnya prestasi belajar atau kinerja di sekolah.
+<div class="option1"
+onmouseenter="lihat2()">
+</div>
+</div>
+
+<div class="card">
+<div class="number">15%</div>
+Gangguan kesehatan mental.
+<div class="option1"
+onmouseenter="lihat3()">
+</div>
+</div>
+
+</section>
+
+<section>
+
+<h1>Resiko Cyberbullying</h1>
+<h2>Bagi Pelaku</h2>
+
+<div class="grid">
+
+<div class="card">
+    
+<div class="number1">1,73 kali lebih tinggi</div>
+Berisiko mengalami depresi dan gangguan kesehatan mental.
+<div class="option1"
+onmouseenter="pelaku1()">
+</div>
+</div>
+
+<div class="card">
+<div class="number1">Hilangnya Empati</div>
+Menurunnya empati dan meningkatnya perilaku agresif.
+<div class="option1"
+onmouseenter="pelaku2()">
+</div>
+</div>
+
+<div class="card">
+<div class="number1">Kriminalitas lainnya</div>
+Lebih berisiko terlibat dalam perilaku negatif lainnya
+<div class="option1"
+onmouseenter="pelaku3()">
+</div>
+    </div>
+
+</section>
+
+<section>
+
+<h2>Cara Mencegah Cyberbullying</h2>
+
+<div class="card">
+
+<p id="mencegah">
+
+Klik tombol di bawah.
+
+</p>
+
+<button onclick="mencegah()">Tampilkan Cara</button>
+
+</div>
+
+</section>
+
+
+<section id="game">
+
+<h2>Kuis Singkat</h2>
+
+ <div class="card quiz">
+
+<p>
+1. Apa yang dimaksud dengan cyberbullying?
+</p>
+
+<div class="option"
+onclick="salah()">
+
+A. Kegiatan bermain internet untuk mencari informasi
+</div>
+
+<div class="option"
+onclick="benar()">
+
+B. Tindakan menyakiti atau mengganggu seseorang melalui media digital
+</div>
+
+<div class="option"
+onclick="salah()">
+
+C. Menggunakan media sosial untuk berkomunikasi dengan teman
+</div>
+
+<div class="option"
+onclick="salah()">
+D. Membuat konten kreatif di internet
+</div>
+
+</div>
+</section>
+
+<section>
+     <div class="card quiz">
+<p>
+2. Manakah contoh tindakan cyberbullying?
+</p>
+
+<div class="option"
+onclick="salah()">
+
+A. Memberikan komentar positif di media sosial
+
+</div>
+
+<div class="option"
+onclick="salah()">
+
+B. Membantu teman membuat akun online
+</div>
+
+<div class="option"
+onclick="salah()">
+
+C. Mengikuti akun teman di media sosial
+</div>
+
+<div class="option"
+onclick="benar()">
+
+D. Menyebarkan foto teman tanpa izin untuk mempermalukannya
+</div>
+
+</div>
+</section>
+
+<section>
+     <div class="card quiz">
+<p>
+3. Manakah contoh tindakan cyberbullying?
+</p>
+
+<div class="option"
+onclick="salah()">
+
+A. Memberikan komentar positif di media sosial
+
+</div>
+
+<div class="option"
+onclick="salah()">
+
+B. Membantu teman membuat akun online
+</div>
+
+<div class="option"
+onclick="salah()">
+
+C. Mengikuti akun teman di media sosial
+</div>
+
+<div class="option"
+onclick="benar()">
+
+D. Menyebarkan foto teman tanpa izin untuk mempermalukannya
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 Edukasi Cyber Bullying | Stop Bullying, Spread Kindness ❤️
+</footer>
+
+<script>
+
+function darkMode(){
+document.body.classList.toggle("dark");
+}
+
+const data=[
+"Gunakan bahasa yang sopan.",
+"Pikirkan sebelum memposting atau berkomentar.",
+"Hormati perbedaan pendapat.",
+"Jaga privasi akun.",
+"Blokir dan laporkan pelaku.",
+"Dukung korban dan jangan ikut membully."
+];
+
+function mencegah(){
+
+let acak=Math.floor(Math.random()*data.length);
+
+document.getElementById("mencegah").innerHTML=data[acak];
+
+}
+
+function benar(){
+
+alert("🎉 Benar!!");
+
+}
+
+function salah(){
+
+alert("❌ Kurang tepat.");
+
+}
+
+function lihat1(){
+   alert("Korban cenderung menarik diri dari lingkungan sosial, merasa malu, takut, dan kehilangan kepercayaan terhadap orang lain. UNICEF juga menemukan bahwa lebih dari 33% (1 dari 3) remaja di 30 negara mengaku pernah menjadi korban cyberbullying, yang dapat berdampak pada hubungan sosial dan kesejahteraan emosional mereka.");
+}
+
+function lihat2(){
+    alert("Korban sering kesulitan berkonsentrasi, kehilangan motivasi belajar, dan bahkan tidak ingin datang ke sekolah. Survei UNICEF di 30 negara menunjukkan bahwa 20% (1 dari 5) remaja pernah bolos sekolah akibat cyberbullying dan kekerasan daring.")
+}
+
+function lihat3(){
+    alert("Korban cyberbullying berisiko mengalami stres, kecemasan, depresi, hingga kehilangan rasa percaya diri. Dampak ini dapat berlangsung lama dan memengaruhi kualitas hidup korban. Organisasi Kesehatan Dunia (WHO) melaporkan bahwa sekitar 15% (1 dari 6) remaja di 44 negara dan wilayah pernah menjadi korban cyberbullying.")
+}
+
+function pelaku1(){
+    alert ("Pelaku cyberbullying lebih rentan mengalami depresi, kecemasan, dan stres dibandingkan orang yang tidak melakukan bullying. Meta-analisis terhadap 31 penelitian dengan 133.688 responden menunjukkan bahwa pelaku bullying memiliki risiko 1,73 kali lebih tinggi mengalami depresi dibandingkan bukan pelaku.")
+}
+
+function pelaku2(){
+    alert ("Pelaku cenderung memiliki empati yang lebih rendah dan lebih mudah menunjukkan perilaku agresif, sehingga hubungan sosial dengan teman dan keluarga dapat memburuk. Berbagai meta-analisis internasional menunjukkan bahwa rendahnya empati merupakan salah satu faktor yang paling kuat berkaitan dengan perilaku cyberbullying.")
+}
+
+function pelaku3(){
+    alert ("Pelaku cyberbullying memiliki kemungkinan lebih besar melakukan tindakan berisiko lain, seperti penyalahgunaan alkohol atau narkoba, kenakalan remaja, dan pelanggaran aturan. Tinjauan internasional terhadap puluhan meta-analisis juga menemukan bahwa perilaku cyberbullying berkaitan dengan meningkatnya berbagai masalah perilaku (externalizing behaviors).")
+}
+
+</script>
+
+</body>
+</html>
