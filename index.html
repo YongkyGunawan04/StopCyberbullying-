@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edukasi Cyber Bullying</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#ededed,#fcfcfc);
+transition:0.4s;
+color:#222;
+}
+
+.dark{
+background:#111827;
+color:white;
+}
+
+header{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+background:linear-gradient(135deg,#2563eb,#06b6d4);
+color:white;
+}
+
+header h1{
+font-size:80px;
+margin-bottom:10px;
+animation: muncul 3s;
+}
+
+header p{
+margin:20px;
+font-size:20px;
+animation: muncul 3s;
+}
+
+.number{
+font-size:40px;
+font-weight:bold;
+color:#2563eb;
+}
+
+.number1{
+font-size:35px;
+font-weight:bold;
+color:#2563eb;
+}
+
+.dark.number{
+    color:#38bdf8;
+}
+
+.container{
+width: 100%;
+max-width:1100px;
+margin:auto;
+padding: 30px;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:20px 0;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.dark .card{
+background:#1f2937;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+h2{
+color:#000304;
+margin-bottom:15px;
+}
+
+.dark h2{
+    color: white;
+    margin-bottom: 15px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-size:16px;
+margin:8px;
+transition:.3s;
+animation: muncul 3s;
+}
+
+button:hover{
+transform: scale(1.08);
+}
+
+.case{
+padding:15px;
+background:#cddaff;
+border-left:6px solid rgb(27, 35, 252);
+margin:10px 0;
+border-radius:10px;
+}
+
+.dark .case{
+background:#162f5f;
+}
+
+.quiz{
+margin-top:15px;
+}
+
+.option{
+display:block;
+margin:10px 0;
+padding:10px;
+background:#2563eb;
+color: white;
+border-radius:10px;
+cursor:pointer;
+}
+
+.option1{
+display:block;
+margin:10px 0;
+padding:10px;
+background:rgb(255, 255, 255);
+border-radius:10px;
+cursor:pointer;
+}
+
+.option:hover{
+background:#1d4ed8;
+}
+
+
+.primary{
+    background: white;
+    color: #2563eb;
+}
+
+.secondary{
+    background-color: #111;
+    color:white;
+}
+
+footer{
+text-align:center;
+padding:20px;
+margin-top:20px;
+}
+
+@keyframes muncul{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+section{
+padding:60px 10%;
+}
+}
+
+section{
+    padding: 20px 10%;
+}
+
+.tip{
+padding:12px;
+background:#E8F5E9;
+margin:10px 0;
+border-radius:10px;
+}
+
+.dark .tip{
+background:#2c3e2f;
+}
+
+#miniGame .card{
+    text-align:center;
+}
+
+#gameOptions button{
+    display:block;
+    width:100%;
+    margin:10px 0;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#gameOptions button:hover{
+    background:#1d4ed8;
+}
+
+#gameResult{
+    margin-top:15px;
+    font-weight:bold;
+    font-size:18px;
+}
+
+/* Animasi Benar */
+.correct{
+    background:#22c55e !important;
+    color:white !important;
+    animation:pop .5s;
+}
+
+/* Animasi Salah */
+.wrong{
+    background:#ef4444 !important;
+    color:white !important;
+    animation:shake .5s;
+}
+
+/* Efek Pop */
+@keyframes pop{
+    0%{
+        transform:scale(0.8);
+    }
+    60%{
+        transform:scale(1.15);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+
+/* Efek Getar */
+@keyframes shake{
+    0%{transform:translateX(0);}
+    20%{transform:translateX(-8px);}
+    40%{transform:translateX(8px);}
+    60%{transform:translateX(-8px);}
+    80%{transform:translateX(8px);}
+    100%{transform:translateX(0);}
+}
+
+/* Animasi tulisan */
+#gameResult{
+    font-size:20px;
+    font-weight:bold;
+    margin-top:20px;
+    transition:.3s;
+}
+
+#timer{
+    font-size:22px;
+    font-weight:bold;
+    color:#2563eb;
+    text-align:center;
+    margin-bottom:15px;
+    transition:.3s;
+}
+
+#timer.warning{
+    color:#ef4444;
+    animation:pulse .8s infinite;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.1);}
+    100%{transform:scale(1);}
+}
+
+.certificate{
+    text-align:center;
+}
+
+#certificate{
+
+    margin-top:30px;
+    padding:35px;
+
+    border:8px solid #f4c542;
+    border-radius:18px;
+
+    background:linear-gradient(135deg,#fff9db,#ffffff);
+
+    animation:pop .6s;
+
+}
+
+#certificate h1{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+#certificate h2{
+    color:#d97706;
+}
+
+#certificate h3{
+    margin:20px 0;
+    color:#111827;
+}
+
+#printBtn{
+    margin-top:20px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+<h1> Stop Cyberbullying</h1>
+<p>Bijak Bermedia Sosial, Stop Perundungan Digital</p>
+
+<button class="primary"
+onclick="document.getElementById('info').scrollIntoView()">
+Mulai
+</button>
+
+<button class="secondary"
+onclick="darkMode()">
+🌙 Dark Mode
+</button>
+</header>
+
+<div class="container">
+
+<section id="info">
+
+</div>
+
+</section> 
+<section>
+    <div class="card">
+<h2>Apa Itu Cyberbullying?</h2>
+
+<p>
+Cyberbullying adalah tindakan perundungan atau penyalahgunaan yang dilakukan melalui teknologi digital, seperti media sosial, pesan instan, forum online, atau platform internet lainnya, dengan tujuan menyakiti, mempermalukan, mengancam, atau mengganggu orang lain.
+</p>
+
+</div>
+</section>
+
+<section>
+    <div class="card">
+<h2>Jenis-Jenis Cyberbullying</h2>
+
+<div class="case">
+    <b> 1. Harassment(pelecehan)</b><br><br>
+
+Mengirim pesan kasar, menghina, atau mengancam secara terus-menerus.
+
+ </div>
+
+<div class="case">
+    <b> 2. Flaming</b><br><br>
+
+    Berdebat dengan kata-kata kasar di media sosial atau game online.
+</div>
+
+<div class="case">
+    <b> 3. Outing</b><br><br>
+
+    Menyebarkan foto, video, atau rahasia seseorang tanpa izin.
+</div>
+
+<div class="case">
+    <b> 4. Exclusion</b><br><br>
+
+Mengucilkan seseorang dari grup online dengan sengaja.
+</div>
+
+<div class="case">
+    <b> 5. Hate Speech</b><br><br>
+
+   Menyamar menjadi orang lain untuk merusak nama baiknya.
+</div>
+
+<div class="case">
+    <b> 6. Impersonation</b><br><br>
+
+    Menyamar menjadi orang lain untuk merusak nama baiknya.
+</div>
+
+</div>
+</section>
+   
+<section>
+    <div class="card">
+<h2>Contoh Kasus Cyber Bullying</h2>
+
+<div class="case">
+<b>Kasus 1</b><br><br>
+
+Seorang siswa mengunggah foto temannya ke media sosial
+lalu memberikan caption yang menghina penampilannya.
+Banyak pengguna lain ikut memberikan komentar negatif
+hingga korban merasa malu dan tidak percaya diri.
+</div>
+
+<div class="case">
+<b>Kasus 2</b><br><br>
+
+Seseorang membuat akun palsu menggunakan nama temannya,
+kemudian menyebarkan informasi bohong sehingga reputasi korban rusak.
+</div>
+
+<div class="case">
+<b>Kasus 3</b><br><br>
+
+Di grup kelas, beberapa siswa terus-menerus mengirim pesan ejekan
+kepada satu siswa sehingga korban memilih keluar dari grup
+dan merasa takut berinteraksi dengan teman-temannya.
+</div>
+
+</div>
+</section>
+
+<section>
+
+<h1>Dampak Cyberbullying</h1>
+<h2>Bagi Korban</h2>
+
+<div class="grid">
+
+<div class="card">
+    
+<div class="number">33%</div>
+Kesulitan Bersosialisasi.
+<div class="option1"
+onmouseenter="lihat1()">
+</div>
+</div>
+
+<div class="card">
+<div class="number">20%</div>
+Menurunnya prestasi belajar atau kinerja di sekolah.
+<div class="option1"
+onmouseenter="lihat2()">
+</div>
+</div>
+
+<div class="card">
+<div class="number">15%</div>
+Gangguan kesehatan mental.
+<div class="option1"
+onmouseenter="lihat3()">
+</div>
+</div>
+
+</section>
+
+<section>
+
+<h1>Resiko Cyberbullying</h1>
+<h2>Bagi Pelaku</h2>
+
+<div class="grid">
+
+<div class="card">
+    
+<div class="number1">1,73 kali lebih tinggi</div>
+Berisiko mengalami depresi dan gangguan kesehatan mental.
+<div class="option1"
+onmouseenter="pelaku1()">
+</div>
+</div>
+
+<div class="card">
+<div class="number1">Hilangnya Empati</div>
+Menurunnya empati dan meningkatnya perilaku agresif.
+<div class="option1"
+onmouseenter="pelaku2()">
+</div>
+</div>
+
+<div class="card">
+<div class="number1">Kriminalitas lainnya</div>
+Lebih berisiko terlibat dalam perilaku negatif lainnya
+<div class="option1"
+onmouseenter="pelaku3()">
+</div>
+    </div>
+
+</section>
+
+<section>
+
+<h2>Cara Mencegah Cyberbullying</h2>
+
+<div class="card">
+
+<p id="mencegah">
+
+Klik tombol di bawah.
+
+</p>
+
+<button onclick="mencegah()">Tampilkan Cara</button>
+
+</div>
+
+</section>
+
+
+<section id="miniGame">
+
+    <div id="startScreen">
+
+    <h2>🎮 Game Cyberbullying Awareness</h2>
+<div class="card">
+    <p>
+        Jawab 5 soal dalam waktu <b>15 detik</b> untuk setiap soal.
+        Raih minimal <b>4/5</b> untuk mendapatkan sertifikat.
+    </p>
+
+    <button onclick="startGame()">
+        ▶️ Start Game
+    </button>
+    </div>
+</div>
+
+<div id="gameArea" style="display:none;">
+<div class="card">
+    <div id="timer">
+        ⏳ Waktu: <span id="time">15</span> detik
+    </div>
+
+    <h3 id="gameQuestion"></h3>
+
+    <div id="gameOptions"></div>
+
+    <p id="gameResult"></p>
+
+    <button id="nextGame" style="display:none;">
+        Soal Berikutnya
+    </button>
+    </div>
+</div>
+
+</section>
+
+<section id="certificateSection" style="display:none;">
+
+    <div class="card certificate">
+
+        <h1>🏆 Sertifikat</h1>
+
+        <h2>Cyberbullying Awareness</h2>
+
+        <p>Sertifikat ini diberikan kepada</p>
+
+        <input
+            type="text"
+            id="playerName"
+            placeholder="Masukkan Nama"
+            style="padding:10px;width:400px;text-align:center;border-radius:8px;">
+
+        <br><br>
+
+        <button onclick="generateCertificate()">
+            Tampilkan Sertifikat
+        </button>
+
+        <div id="certificate" style="display:none;"></div>
+
+    </div>
+
+</section>
+
+<footer>
+© 2026 Edukasi Cyber Bullying | Stop Bullying, Spread Kindness ❤️
+</footer>
+
+<script>
+
+function darkMode(){
+document.body.classList.toggle("dark");
+}
+
+const data=[
+"Gunakan bahasa yang sopan.",
+"Pikirkan sebelum memposting atau berkomentar.",
+"Hormati perbedaan pendapat.",
+"Jaga privasi akun.",
+"Blokir dan laporkan pelaku.",
+"Dukung korban dan jangan ikut membully."
+];
+
+function mencegah(){
+
+let acak=Math.floor(Math.random()*data.length);
+
+document.getElementById("mencegah").innerHTML=data[acak];
+
+}
+
+const questions=[
+
+{
+scenario:"Temanmu terus dihina melalui komentar Instagram.",
+options:[
+"Membalas hinaan tersebut.",
+"Melaporkan akun pelaku dan memberi dukungan kepada teman.",
+"Menyebarkan komentar itu ke teman lain."
+],
+correct:1,
+feedback:"Benar! Memberikan dukungan kepada korban dan melaporkan pelaku adalah tindakan yang tepat."
+},
+
+{
+scenario:"Kamu menerima pesan ancaman dari seseorang yang tidak dikenal.",
+options:[
+"Menyimpan bukti, memblokir akun, lalu melapor kepada orang tua/guru.",
+"Membalas ancaman tersebut.",
+"Menghapus semua bukti."
+],
+correct:0,
+feedback:"Benar! Simpan bukti dan laporkan agar masalah dapat ditangani."
+},
+
+{
+scenario:"Ada teman yang menyebarkan foto seseorang untuk mempermalukannya.",
+options:[
+"Ikut membagikan foto tersebut.",
+"Membiarkannya saja.",
+"Mengingatkan teman agar menghapus unggahan dan tidak menyebarkannya lagi."
+],
+correct:2,
+feedback:"Benar! Menghentikan penyebaran konten yang merugikan adalah tindakan yang bertanggung jawab."
+}
+
+];
+
+function lihat1(){
+   alert("Korban cenderung menarik diri dari lingkungan sosial, merasa malu, takut, dan kehilangan kepercayaan terhadap orang lain. UNICEF juga menemukan bahwa lebih dari 33% (1 dari 3) remaja di 30 negara mengaku pernah menjadi korban cyberbullying, yang dapat berdampak pada hubungan sosial dan kesejahteraan emosional mereka.");
+}
+
+function lihat2(){
+    alert("Korban sering kesulitan berkonsentrasi, kehilangan motivasi belajar, dan bahkan tidak ingin datang ke sekolah. Survei UNICEF di 30 negara menunjukkan bahwa 20% (1 dari 5) remaja pernah bolos sekolah akibat cyberbullying dan kekerasan daring.")
+}
+
+function lihat3(){
+    alert("Korban cyberbullying berisiko mengalami stres, kecemasan, depresi, hingga kehilangan rasa percaya diri. Dampak ini dapat berlangsung lama dan memengaruhi kualitas hidup korban. Organisasi Kesehatan Dunia (WHO) melaporkan bahwa sekitar 15% (1 dari 6) remaja di 44 negara dan wilayah pernah menjadi korban cyberbullying.")
+}
+
+function pelaku1(){
+    alert ("Pelaku cyberbullying lebih rentan mengalami depresi, kecemasan, dan stres dibandingkan orang yang tidak melakukan bullying. Meta-analisis terhadap 31 penelitian dengan 133.688 responden menunjukkan bahwa pelaku bullying memiliki risiko 1,73 kali lebih tinggi mengalami depresi dibandingkan bukan pelaku.")
+}
+
+function pelaku2(){
+    alert ("Pelaku cenderung memiliki empati yang lebih rendah dan lebih mudah menunjukkan perilaku agresif, sehingga hubungan sosial dengan teman dan keluarga dapat memburuk. Berbagai meta-analisis internasional menunjukkan bahwa rendahnya empati merupakan salah satu faktor yang paling kuat berkaitan dengan perilaku cyberbullying.")
+}
+
+function pelaku3(){
+    alert ("Pelaku cyberbullying memiliki kemungkinan lebih besar melakukan tindakan berisiko lain, seperti penyalahgunaan alkohol atau narkoba, kenakalan remaja, dan pelanggaran aturan. Tinjauan internasional terhadap puluhan meta-analisis juga menemukan bahwa perilaku cyberbullying berkaitan dengan meningkatnya berbagai masalah perilaku (externalizing behaviors).")
+}
+
+const gameQuestions = [
+
+{
+question:"1. Apa yang dimaksud dengan cyberbullying?",
+options:[
+"Perundungan yang dilakukan melalui media digital.",
+"Bermain game bersama teman.",
+"Membuat akun media sosial baru.",
+"Menggunakan internet untuk belajar."
+],
+answer:0
+},
+
+{
+question:"2. Apa yang sebaiknya dilakukan jika menjadi korban cyberbullying?",
+options:[
+"Membalas dengan kata-kata kasar.",
+"Melaporkan kepada orang tua, guru, atau orang yang dipercaya.",
+"Menyebarkan kejadian tersebut agar viral.",
+"Menghapus semua akun media sosial tanpa memberi tahu siapa pun."
+],
+answer:1
+},
+
+{
+question:"3. Perilaku berikut yang termasuk cyberbullying adalah...",
+options:[
+"Memberikan komentar yang membangun.",
+"Mengirim ucapan selamat ulang tahun.",
+"Menyebarkan foto teman tanpa izin untuk mempermalukannya.",
+"Membantu teman mengerjakan tugas."
+],
+answer:2
+},
+
+{
+question:"4. Mengapa kita harus berpikir sebelum mengunggah sesuatu di media sosial?",
+options:[
+"Agar unggahan terlihat lebih menarik.",
+"Karena semua orang pasti menyukai unggahan kita.",
+"Agar tidak menyakiti atau merugikan orang lain.",
+"Supaya mendapatkan lebih banyak pengikut."
+],
+answer:2
+},
+
+{
+question:"5. Apa yang harus dilakukan jika melihat teman menjadi korban cyberbullying?",
+options:[
+"Ikut mengejek agar dianggap lucu.",
+"Mendukung korban dan melaporkan pelaku kepada pihak yang dipercaya.",
+"Menyebarkan unggahan tersebut kepada teman lain.",
+"Mengabaikannya karena bukan urusan kita."
+],
+answer:1
+}
+
+];
+let gameIndex=0;
+let gameScore=0;
+
+function loadGame(){
+
+document.getElementById("gameQuestion").innerHTML=
+gameQuestions[gameIndex].question;
+
+const area=document.getElementById("gameOptions");
+area.innerHTML="";
+
+const pilihan=["A","B","C","D"];
+
+gameQuestions[gameIndex].options.forEach((text,index)=>{
+
+const btn=document.createElement("button");
+
+btn.innerHTML=`<b>${pilihan[index]}.</b> ${text}`;
+
+btn.onclick=function(){
+
+    clearInterval(timer);
+
+    const buttons=document.querySelectorAll("#gameOptions button");
+    buttons.forEach(b=>b.disabled=true);
+
+    if(index==gameQuestions[gameIndex].answer){
+
+        btn.classList.add("correct");
+
+        gameScore++;
+
+        document.getElementById("gameResult").innerHTML="🎉 Benar! Hebat!";
+        document.getElementById("gameResult").style.color="#16a34a";
+
+    }else{
+
+        btn.classList.add("wrong");
+
+        buttons[gameQuestions[gameIndex].answer].classList.add("correct");
+
+        document.getElementById("gameResult").innerHTML="❌ Jawaban kurang tepat!";
+        document.getElementById("gameResult").style.color="#dc2626";
+
+    }
+
+    setTimeout(()=>{
+        document.getElementById("nextGame").style.display="inline-block";
+    },700);
+
+};
+
+area.appendChild(btn);
+
+});
+
+startTimer();
+
+}
+
+document.getElementById("nextGame").onclick=function(){
+
+gameIndex++;
+
+if(gameIndex<gameQuestions.length){
+
+document.getElementById("gameResult").innerHTML="";
+this.style.display="none";
+loadGame();
+
+}else{
+
+document.getElementById("gameQuestion").innerHTML=
+"🎉 Permainan Selesai";
+
+document.getElementById("gameOptions").innerHTML="";
+
+document.getElementById("gameResult").innerHTML=
+"Skor: "+gameScore+" / "+gameQuestions.length;
+
+this.style.display="none";
+
+if(gameScore>=4){
+
+    document.getElementById("certificateSection").style.display="block";
+
+}else{
+
+    document.getElementById("gameResult").innerHTML+=
+    "<br><br>😊 Skor minimal untuk mendapatkan sertifikat adalah <b>4/5</b>. Yuk, coba lagi!";
+
+}
+
+}
+
+};
+
+let timeLeft = 15;
+let timer;
+function startTimer(){
+
+    clearInterval(timer);
+
+    timeLeft = 15;
+
+    document.getElementById("time").innerHTML = timeLeft;
+    document.getElementById("timer").classList.remove("warning");
+
+    timer = setInterval(function(){
+
+        timeLeft--;
+
+        document.getElementById("time").innerHTML = timeLeft;
+
+        if(timeLeft <= 5){
+            document.getElementById("timer").classList.add("warning");
+        }
+
+        if(timeLeft <= 0){
+
+            clearInterval(timer);
+
+            document.getElementById("gameResult").style.color="red";
+            document.getElementById("gameResult").innerHTML=
+            "⏰ Waktu habis!";
+
+            document.querySelectorAll("#gameOptions button").forEach(btn=>{
+                btn.disabled=true;
+            });
+
+            document.getElementById("nextGame").style.display="inline-block";
+
+        }
+
+    },1000);
+
+}
+
+//loadGame();
+
+function startGame(){
+
+    document.getElementById("startScreen").style.display="none";
+
+    document.getElementById("gameArea").style.display="block";
+
+    gameIndex=0;
+    gameScore=0;
+
+    loadGame();
+
+}
+
+function generateCertificate(){
+
+    let nama=document.getElementById("playerName").value;
+
+    if(nama==""){
+
+        alert("Masukkan nama terlebih dahulu.");
+
+        return;
+
+    }
+
+    document.getElementById("certificate").style.display="block";
+
+    document.getElementById("certificate").innerHTML=`
+
+        <h1>🏆 CERTIFICATE</h1>
+
+        <h2>Cyberbullying Awareness</h2>
+
+        <p>Diberikan kepada</p>
+
+        <h3>${nama}</h3>
+
+        <p>
+        Atas keberhasilan memperoleh skor
+        <b>${gameScore}/${gameQuestions.length}</b>
+        pada Game Edukasi Cyberbullying.
+        </p>
+
+        <p><b>Teruslah menjadi pengguna internet yang bijak dan menghargai sesama.</b></p>
+
+        <button id="printBtn" onclick="window.print()">
+            🖨 Cetak Sertifikat
+        </button>
+
+    `;
+
+}
+
+</script>
+
+</body>
+</html>
